@@ -48,7 +48,7 @@ function normalizeFeedback(raw: RawRecord): Feedback {
   };
 }
 
-const BASE = "https://adham5-n8n.app.n8n.cloud/webhook/syncra";
+const BASE = "https://n8n-utdv.srv1534249.hstgr.cloud/webhook/syncra";
 const ORDERS_URL        = `${BASE}/orders`;
 const APPROVE_URL       = `${BASE}/approve-order`;
 const FEEDBACK_URL      = `${BASE}/feedback`;
